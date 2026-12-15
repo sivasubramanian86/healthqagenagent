@@ -184,7 +184,7 @@ export const nlpQuery = functions.https.onRequest(async (req, res) => {
       try {
         const { GoogleGenerativeAI } = require('@google/generative-ai');
         const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-        const model = genAI.getGenerativeModel({ model: 'gemini-pro' });
+        const model = genAI.getGenerativeModel({ model: 'gemini-3.8-flash-001' });
         
         const prompt = `You are a healthcare compliance AI assistant. Analyze the following test results and answer the user's question.
 
